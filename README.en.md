@@ -1,0 +1,44 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark-en.webp">
+  <img src="assets/banner-light-en.webp" width="100%" alt="Bartosz Kolaj, co-founder of Programo in Poznań">
+</picture>
+
+I run [Programo](https://programo.pl), a software house in Poznań, Poland, with Wojciech Płonka. We build websites, online stores, apps and automations for companies. I look after the business side.
+
+- **Clients.** First call, demo, quote, and running the project through to launch.
+- **Automation.** Leads, calls, email and invoices in one system instead of spreadsheets.
+- **Hiring.** I am building our sales team: job ads, CV applications, trial calls and onboarding.
+
+[bartoszkolaj.pl](https://bartoszkolaj.pl/en) · [LinkedIn](https://www.linkedin.com/in/bartosz-kolaj-b80a10294/) · [bartosz.kolaj@programo.pl](mailto:bartosz.kolaj@programo.pl) · [Polski](README.md)
+
+## Projects
+
+<p>
+<a href="https://modulora.pl"><img src="assets/modulora-en.webp" width="49%" alt="Modulora: 3D structure configurator"></a>
+<a href="https://estalo.pl"><img src="assets/estalo-en.webp" width="49%" alt="Estalo: AI CRM for real estate agencies"></a>
+<a href="https://programo.pl/projects/jedmar"><img src="assets/jedmar-en.webp" width="49%" alt="Jedmar: iOS and Android apps"></a>
+<a href="https://innochem.pl"><img src="assets/innochem-en.webp" width="49%" alt="Innochem: Royal Purple distributor store"></a>
+<a href="https://lovemynaegel.de"><img src="assets/lovemynaegel-en.webp" width="49%" alt="LoveMyNägel: store for the German market"></a>
+<a href="https://skupnieruchomoscipl.pl"><img src="assets/skup-en.webp" width="49%" alt="Skup Nieruchomości: website, tracking and Google Ads"></a>
+</p>
+
+- **[Modulora](https://modulora.pl)**: carports, gazebos, garages and halls in timber or steel. Set the dimensions in the browser and the price updates live.
+- **[Estalo](https://estalo.pl)**: one note after a meeting becomes a client card and a reminder. The waiting list is open.
+- **[Jedmar](https://programo.pl/projects/jedmar)**: two native apps for a tool store, with over 1,400 products and parts diagrams for 73 tools.
+- **[Innochem](https://innochem.pl)**: an oil store with guest checkout and an admin panel for the owner.
+- **[LoveMyNägel](https://lovemynaegel.de)**: a catalogue of nailers and nails in German, Polish and English.
+- **[Skup Nieruchomości](https://skupnieruchomoscipl.pl)**: six pages matched to ad groups, plus the Google Ads campaign.
+
+Also live: [WKS Poznań](https://wkspoznan.pl), [W. Safe Finance](https://www.wsafefinance.pl), [KK Tarnovia](https://kktarnovia.pl), [Basen Posnania](https://basenposnania.pl), [Bajkowa Zieleń](https://bajkowazielen.pl). The rest is at [programo.pl/projekty](https://programo.pl/projekty).
+
+## Automation
+
+| System | What it does |
+| :-- | :-- |
+| **Programo CRM** | leads, call queue, email, projects and tasks in one place |
+| **Accounting** | KSeF e-invoices, JPK tax files and ZUS social insurance, in the same system |
+| **Company radar** | finds manufacturers in a chosen city and scores their potential |
+| **Content radar** | reads industry sources daily and suggests post topics |
+| **RoofScanner** | measures roofs from public GUGiK elevation data |
+
+Client code and our own systems live in private repositories.
