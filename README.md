@@ -42,8 +42,8 @@ Z Wojciechem Płonką prowadzę [Programo](https://programo.pl), software house 
 
 <a href="https://lovemynaegel.de">
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/lovemynaegel-scena-stop.webp">
-  <img src="assets/lovemynaegel-scena.webp" width="100%" alt="LoveMyNägel: sklep na rynek niemiecki">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/lovemynaegel-makieta-stop.webp">
+  <img src="assets/lovemynaegel-makieta.webp" width="100%" alt="LoveMyNägel: sklep na rynek niemiecki">
 </picture>
 </a>
 
