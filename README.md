@@ -33,8 +33,8 @@ Z Wojciechem Płonką prowadzę [Programo](https://programo.pl), software house 
 
 <a href="https://programo.pl/projects/jedmar">
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/jedmar-scena-stop.webp">
-  <img src="assets/jedmar-scena.webp" width="100%" alt="Jedmar: aplikacje mobilne i schematy części">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/jedmar-makieta-stop.webp">
+  <img src="assets/jedmar-makieta.webp" width="100%" alt="Jedmar: aplikacje mobilne i schematy części">
 </picture>
 </a>
 
