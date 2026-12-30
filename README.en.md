@@ -13,17 +13,41 @@ I run [Programo](https://programo.pl), a software house in Poznań, Poland, with
 
 ## My projects
 
-<p>
-<a href="https://vaciarz.pl"><img src="assets/vaciarz-en.webp" width="49%" alt="Vaciarz: free bookkeeping software"></a>
-<a href="https://modulora.pl"><img src="assets/modulora-en.webp" width="49%" alt="Modulora: 3D structure configurator"></a>
-<a href="https://programo.pl/projects/jedmar"><img src="assets/jedmar-en.webp" width="49%" alt="Jedmar: iOS and Android apps"></a>
-<a href="https://lovemynaegel.de"><img src="assets/lovemynaegel-en.webp" width="49%" alt="LoveMyNägel: store for the German market"></a>
-</p>
+<a href="https://vaciarz.pl">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/vaciarz-scena-en-stop.webp">
+  <img src="assets/vaciarz-scena-en.webp" width="100%" alt="Vaciarz: free bookkeeping software">
+</picture>
+</a>
 
-- **[Vaciarz](https://vaciarz.pl)**: free bookkeeping software for Polish sole traders and small companies. It calculates tax and social security, prepares JPK files and sends invoices to KSeF.
-- **[Modulora](https://modulora.pl)**: carports, gazebos, garages and halls in timber or steel. Set the dimensions in the browser and the price updates live.
-- **[Jedmar](https://programo.pl/projects/jedmar)**: two native apps for a tool store, with over 1,400 products and parts diagrams for 73 tools.
-- **[LoveMyNägel](https://lovemynaegel.de)**: a catalogue of nailers and nails in German, Polish and English.
+**[Vaciarz](https://vaciarz.pl)**: free bookkeeping software for Polish sole traders and small companies. It calculates tax and social security, prepares JPK files and sends invoices to KSeF.
+
+<a href="https://modulora.pl">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/modulora-scena-en-stop.webp">
+  <img src="assets/modulora-scena-en.webp" width="100%" alt="Modulora: 3D structure configurator">
+</picture>
+</a>
+
+**[Modulora](https://modulora.pl)**: carports, gazebos, garages and halls in timber or steel. Set the dimensions in the browser and the price updates live.
+
+<a href="https://programo.pl/projects/jedmar">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/jedmar-scena-en-stop.webp">
+  <img src="assets/jedmar-scena-en.webp" width="100%" alt="Jedmar: iOS and Android apps">
+</picture>
+</a>
+
+**[Jedmar](https://programo.pl/projects/jedmar)**: two native apps for a tool store, with over 1,400 products and parts diagrams for 73 tools.
+
+<a href="https://lovemynaegel.de">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/lovemynaegel-scena-en-stop.webp">
+  <img src="assets/lovemynaegel-scena-en.webp" width="100%" alt="LoveMyNägel: store for the German market">
+</picture>
+</a>
+
+**[LoveMyNägel](https://lovemynaegel.de)**: a catalogue of nailers and nails in German, Polish and English.
 
 ## Programo projects
 

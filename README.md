@@ -13,17 +13,41 @@ Z Wojciechem Płonką prowadzę [Programo](https://programo.pl), software house 
 
 ## Moje projekty
 
-<p>
-<a href="https://vaciarz.pl"><img src="assets/vaciarz.webp" width="49%" alt="Vaciarz: darmowy program do księgowości"></a>
-<a href="https://modulora.pl"><img src="assets/modulora.webp" width="49%" alt="Modulora: konfigurator konstrukcji 3D"></a>
-<a href="https://programo.pl/projects/jedmar"><img src="assets/jedmar.webp" width="49%" alt="Jedmar: aplikacje na iOS i Androida"></a>
-<a href="https://lovemynaegel.de"><img src="assets/lovemynaegel.webp" width="49%" alt="LoveMyNägel: sklep na rynek niemiecki"></a>
-</p>
+<a href="https://vaciarz.pl">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/vaciarz-scena-stop.webp">
+  <img src="assets/vaciarz-scena.webp" width="100%" alt="Vaciarz: darmowy program do księgowości">
+</picture>
+</a>
 
-- **[Vaciarz](https://vaciarz.pl)**: darmowy program do księgowości dla JDG i małych spółek. Liczy podatek i ZUS, robi JPK i wysyła faktury do KSeF.
-- **[Modulora](https://modulora.pl)**: wiaty, altany, garaże i hale z drewna albo stali. Wymiary ustawiasz w przeglądarce, cena zmienia się na bieżąco.
-- **[Jedmar](https://programo.pl/projects/jedmar)**: dwie natywne aplikacje sklepu z narzędziami, ponad 1400 produktów i schematy części do 73 narzędzi.
-- **[LoveMyNägel](https://lovemynaegel.de)**: katalog gwoździarek i gwoździ po niemiecku, polsku i angielsku.
+**[Vaciarz](https://vaciarz.pl)**: darmowy program do księgowości dla JDG i małych spółek. Liczy podatek i ZUS, robi JPK i wysyła faktury do KSeF.
+
+<a href="https://modulora.pl">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/modulora-scena-stop.webp">
+  <img src="assets/modulora-scena.webp" width="100%" alt="Modulora: konfigurator konstrukcji 3D">
+</picture>
+</a>
+
+**[Modulora](https://modulora.pl)**: wiaty, altany, garaże i hale z drewna albo stali. Wymiary ustawiasz w przeglądarce, cena zmienia się na bieżąco.
+
+<a href="https://programo.pl/projects/jedmar">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/jedmar-scena-stop.webp">
+  <img src="assets/jedmar-scena.webp" width="100%" alt="Jedmar: aplikacje na iOS i Androida">
+</picture>
+</a>
+
+**[Jedmar](https://programo.pl/projects/jedmar)**: dwie natywne aplikacje sklepu z narzędziami, ponad 1400 produktów i schematy części do 73 narzędzi.
+
+<a href="https://lovemynaegel.de">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/lovemynaegel-scena-stop.webp">
+  <img src="assets/lovemynaegel-scena.webp" width="100%" alt="LoveMyNägel: sklep na rynek niemiecki">
+</picture>
+</a>
+
+**[LoveMyNägel](https://lovemynaegel.de)**: katalog gwoździarek i gwoździ po niemiecku, polsku i angielsku.
 
 ## Projekty Programo
 
