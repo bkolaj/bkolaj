@@ -15,8 +15,8 @@ Z Wojciechem Płonką prowadzę [Programo](https://programo.pl), software house 
 
 <a href="https://vaciarz.pl">
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/vaciarz-scena-stop.webp">
-  <img src="assets/vaciarz-scena.webp" width="100%" alt="Vaciarz: darmowy program do księgowości">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/vaciarz-makieta-stop.webp">
+  <img src="assets/vaciarz-makieta.webp" width="100%" alt="Vaciarz: darmowy program do księgowości">
 </picture>
 </a>
 
@@ -34,7 +34,7 @@ Z Wojciechem Płonką prowadzę [Programo](https://programo.pl), software house 
 <a href="https://programo.pl/projects/jedmar">
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/jedmar-scena-stop.webp">
-  <img src="assets/jedmar-scena.webp" width="100%" alt="Jedmar: aplikacje na iOS i Androida">
+  <img src="assets/jedmar-scena.webp" width="100%" alt="Jedmar: aplikacje mobilne i schematy części">
 </picture>
 </a>
 
