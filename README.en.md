@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark-en.webp">
-  <img src="assets/banner-light-en.webp" width="100%" alt="Bartosz Kolaj, co-founder of Programo in Poznań">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/baner-ciemny-en.webp">
+  <img src="assets/baner-jasny-en.webp" width="100%" alt="Bartosz Kolaj, co-founder of Programo in Poznań">
 </picture>
 
 I run [Programo](https://programo.pl), a software house in Poznań, Poland, with Wojciech Płonka. We build websites, online stores, apps and automations for companies. I look after the business side.

@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.webp">
-  <img src="assets/banner-light.webp" width="100%" alt="Bartosz Kolaj, współzałożyciel Programo z Poznania">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/baner-ciemny.webp">
+  <img src="assets/baner-jasny.webp" width="100%" alt="Bartosz Kolaj, współzałożyciel Programo z Poznania">
 </picture>
 
 Z Wojciechem Płonką prowadzę [Programo](https://programo.pl), software house z Poznania. Robimy strony, sklepy, aplikacje i automatyzacje dla firm. Ja odpowiadam za stronę biznesową.
