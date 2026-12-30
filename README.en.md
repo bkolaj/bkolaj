@@ -5,9 +5,9 @@
 
 I run [Programo](https://programo.pl), a software house in Poznań, Poland, with Wojciech Płonka. We build websites, online stores, apps and automations for companies. I look after the business side.
 
-- **Clients.** First call, demo, quote, and running the project through to launch.
+- **Sales.** I run the Programo sales team, from the first call to a signed contract.
+- **Clients.** Demo, quote, and running the project through to launch.
 - **Automation.** Leads, calls, email and invoices in one system instead of spreadsheets.
-- **Hiring.** I am building our sales team: job ads, CV applications, trial calls and onboarding.
 
 [bartoszkolaj.pl](https://bartoszkolaj.pl/en) · [LinkedIn](https://www.linkedin.com/in/bartosz-kolaj-b80a10294/) · [bartosz.kolaj@programo.pl](mailto:bartosz.kolaj@programo.pl) · [Polski](README.md)
 

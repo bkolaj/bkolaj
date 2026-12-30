@@ -5,9 +5,9 @@
 
 Z Wojciechem Płonką prowadzę [Programo](https://programo.pl), software house z Poznania. Robimy strony, sklepy, aplikacje i automatyzacje dla firm. Ja odpowiadam za stronę biznesową.
 
-- **Klienci.** Pierwsza rozmowa, demo, wycena i prowadzenie projektu do wdrożenia.
+- **Sprzedaż.** Prowadzę dział sprzedaży Programo, od pierwszego telefonu do podpisanej umowy.
+- **Klienci.** Demo, wycena i prowadzenie projektu do wdrożenia.
 - **Automatyzacje.** Leady, telefony, poczta i faktury w jednym systemie zamiast w arkuszach.
-- **Rekrutacja.** Buduję dział sprzedaży: ogłoszenia, zgłoszenia z CV, próbne rozmowy i wdrożenie nowych osób.
 
 [bartoszkolaj.pl](https://bartoszkolaj.pl) · [LinkedIn](https://www.linkedin.com/in/bartosz-kolaj-b80a10294/) · [bartosz.kolaj@programo.pl](mailto:bartosz.kolaj@programo.pl) · [English](README.en.md)
 
