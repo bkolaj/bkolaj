@@ -15,8 +15,8 @@ I run [Programo](https://programo.pl), a software house in Poznań, Poland, with
 
 <a href="https://vaciarz.pl">
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/vaciarz-scena-en-stop.webp">
-  <img src="assets/vaciarz-scena-en.webp" width="100%" alt="Vaciarz: free bookkeeping software">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/vaciarz-makieta-en-stop.webp">
+  <img src="assets/vaciarz-makieta-en.webp" width="100%" alt="Vaciarz: free bookkeeping software">
 </picture>
 </a>
 
@@ -34,7 +34,7 @@ I run [Programo](https://programo.pl), a software house in Poznań, Poland, with
 <a href="https://programo.pl/projects/jedmar">
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/jedmar-scena-en-stop.webp">
-  <img src="assets/jedmar-scena-en.webp" width="100%" alt="Jedmar: iOS and Android apps">
+  <img src="assets/jedmar-scena-en.webp" width="100%" alt="Jedmar: mobile apps and parts diagrams">
 </picture>
 </a>
 
