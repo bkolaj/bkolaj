@@ -24,8 +24,8 @@ I run [Programo](https://programo.pl), a software house in Poznań, Poland, with
 
 <a href="https://modulora.pl">
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/modulora-scena-en-stop.webp">
-  <img src="assets/modulora-scena-en.webp" width="100%" alt="Modulora: 3D structure configurator">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/modulora-makieta-en-stop.webp">
+  <img src="assets/modulora-makieta-en.webp" width="100%" alt="Modulora: 3D structure configurator">
 </picture>
 </a>
 
