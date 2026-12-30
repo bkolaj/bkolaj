@@ -42,8 +42,8 @@ I run [Programo](https://programo.pl), a software house in Poznań, Poland, with
 
 <a href="https://lovemynaegel.de">
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/lovemynaegel-scena-en-stop.webp">
-  <img src="assets/lovemynaegel-scena-en.webp" width="100%" alt="LoveMyNägel: store for the German market">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/lovemynaegel-makieta-en-stop.webp">
+  <img src="assets/lovemynaegel-makieta-en.webp" width="100%" alt="LoveMyNägel: store for the German market">
 </picture>
 </a>
 
