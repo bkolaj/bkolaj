@@ -14,21 +14,25 @@ Z Wojciechem Płonką prowadzę [Programo](https://programo.pl), software house 
 ## Moje projekty
 
 <p>
-<a href="https://modulora.pl"><img src="assets/modulora.webp" width="32%" alt="Modulora: konfigurator konstrukcji 3D"></a>
-<a href="https://programo.pl/projects/jedmar"><img src="assets/jedmar.webp" width="32%" alt="Jedmar: aplikacje na iOS i Androida"></a>
-<a href="https://lovemynaegel.de"><img src="assets/lovemynaegel.webp" width="32%" alt="LoveMyNägel: sklep na rynek niemiecki"></a>
+<a href="https://vaciarz.pl"><img src="assets/vaciarz.webp" width="49%" alt="Vaciarz: darmowy program do księgowości"></a>
+<a href="https://modulora.pl"><img src="assets/modulora.webp" width="49%" alt="Modulora: konfigurator konstrukcji 3D"></a>
+<a href="https://programo.pl/projects/jedmar"><img src="assets/jedmar.webp" width="49%" alt="Jedmar: aplikacje na iOS i Androida"></a>
+<a href="https://lovemynaegel.de"><img src="assets/lovemynaegel.webp" width="49%" alt="LoveMyNägel: sklep na rynek niemiecki"></a>
 </p>
 
+- **[Vaciarz](https://vaciarz.pl)**: darmowy program do księgowości dla JDG i małych spółek. Liczy podatek i ZUS, robi JPK i wysyła faktury do KSeF.
 - **[Modulora](https://modulora.pl)**: wiaty, altany, garaże i hale z drewna albo stali. Wymiary ustawiasz w przeglądarce, cena zmienia się na bieżąco.
 - **[Jedmar](https://programo.pl/projects/jedmar)**: dwie natywne aplikacje sklepu z narzędziami, ponad 1400 produktów i schematy części do 73 narzędzi.
 - **[LoveMyNägel](https://lovemynaegel.de)**: katalog gwoździarek i gwoździ po niemiecku, polsku i angielsku.
 
 ## Projekty Programo
 
-Za te projekty odpowiadał w Programo Wojciech Płonka:
+Te projekty powstały w Programo, ale nie są moje. Za Estalo, Innochem i Skup Nieruchomości odpowiada Wojciech Płonka.
 
-- **[Estalo](https://estalo.pl)**: z jednej notatki po spotkaniu powstaje karta klienta i przypomnienie. Trwają zapisy na listę oczekujących.
 - **[Innochem](https://innochem.pl)**: sklep z olejami, zamówienia bez konta i panel dla właściciela.
+- **[Ogrody Wielkopolska](https://ogrodywielkopolska.programo.pl)**: strona firmy ogrodniczej z mapą 17 gmin. Wersja podglądowa.
+- **[Underwater](https://underwater.programo.pl)**: strona i sklep centrum nurkowego w Warszawie. Wersja podglądowa.
+- **[Estalo](https://estalo.pl)**: z jednej notatki po spotkaniu powstaje karta klienta i przypomnienie. Trwają zapisy na listę oczekujących.
 - **[Skup Nieruchomości](https://skupnieruchomoscipl.pl)**: sześć podstron pod grupy reklam i kampania Google Ads.
 
 Inne wdrożenia Programo: [WKS Poznań](https://wkspoznan.pl), [W. Safe Finance](https://www.wsafefinance.pl), [KK Tarnovia](https://kktarnovia.pl), [Basen Posnania](https://basenposnania.pl), [Bajkowa Zieleń](https://bajkowazielen.pl). Reszta jest na [programo.pl/projekty](https://programo.pl/projekty).

@@ -14,21 +14,25 @@ I run [Programo](https://programo.pl), a software house in Poznań, Poland, with
 ## My projects
 
 <p>
-<a href="https://modulora.pl"><img src="assets/modulora-en.webp" width="32%" alt="Modulora: 3D structure configurator"></a>
-<a href="https://programo.pl/projects/jedmar"><img src="assets/jedmar-en.webp" width="32%" alt="Jedmar: iOS and Android apps"></a>
-<a href="https://lovemynaegel.de"><img src="assets/lovemynaegel-en.webp" width="32%" alt="LoveMyNägel: store for the German market"></a>
+<a href="https://vaciarz.pl"><img src="assets/vaciarz-en.webp" width="49%" alt="Vaciarz: free bookkeeping software"></a>
+<a href="https://modulora.pl"><img src="assets/modulora-en.webp" width="49%" alt="Modulora: 3D structure configurator"></a>
+<a href="https://programo.pl/projects/jedmar"><img src="assets/jedmar-en.webp" width="49%" alt="Jedmar: iOS and Android apps"></a>
+<a href="https://lovemynaegel.de"><img src="assets/lovemynaegel-en.webp" width="49%" alt="LoveMyNägel: store for the German market"></a>
 </p>
 
+- **[Vaciarz](https://vaciarz.pl)**: free bookkeeping software for Polish sole traders and small companies. It calculates tax and social security, prepares JPK files and sends invoices to KSeF.
 - **[Modulora](https://modulora.pl)**: carports, gazebos, garages and halls in timber or steel. Set the dimensions in the browser and the price updates live.
 - **[Jedmar](https://programo.pl/projects/jedmar)**: two native apps for a tool store, with over 1,400 products and parts diagrams for 73 tools.
 - **[LoveMyNägel](https://lovemynaegel.de)**: a catalogue of nailers and nails in German, Polish and English.
 
 ## Programo projects
 
-Wojciech Płonka led these at Programo:
+These projects were made at Programo, but they are not mine. Wojciech Płonka leads Estalo, Innochem and Skup Nieruchomości.
 
-- **[Estalo](https://estalo.pl)**: one note after a meeting becomes a client card and a reminder. The waiting list is open.
 - **[Innochem](https://innochem.pl)**: an oil store with guest checkout and an admin panel for the owner.
+- **[Ogrody Wielkopolska](https://ogrodywielkopolska.programo.pl)**: a gardening company website with a map of 17 municipalities. Preview version.
+- **[Underwater](https://underwater.programo.pl)**: website and store for a diving centre in Warsaw. Preview version.
+- **[Estalo](https://estalo.pl)**: one note after a meeting becomes a client card and a reminder. The waiting list is open.
 - **[Skup Nieruchomości](https://skupnieruchomoscipl.pl)**: six pages matched to ad groups, plus the Google Ads campaign.
 
 Other Programo work: [WKS Poznań](https://wkspoznan.pl), [W. Safe Finance](https://www.wsafefinance.pl), [KK Tarnovia](https://kktarnovia.pl), [Basen Posnania](https://basenposnania.pl), [Bajkowa Zieleń](https://bajkowazielen.pl). The rest is at [programo.pl/projekty](https://programo.pl/projekty).
