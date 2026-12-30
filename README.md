@@ -24,8 +24,8 @@ Z Wojciechem Płonką prowadzę [Programo](https://programo.pl), software house 
 
 <a href="https://modulora.pl">
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/modulora-scena-stop.webp">
-  <img src="assets/modulora-scena.webp" width="100%" alt="Modulora: konfigurator konstrukcji 3D">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/modulora-makieta-stop.webp">
+  <img src="assets/modulora-makieta.webp" width="100%" alt="Modulora: konfigurator konstrukcji 3D">
 </picture>
 </a>
 
